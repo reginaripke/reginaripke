@@ -2,7 +2,7 @@
 
 ### Business Analyst · Data · Processes · SAP / ERP
 
-Profissional com mais de 15 anos de experiência em ambientes industriais, financeiros, hospitalares e comerciais, atuando na ligação entre **operações, processos e tecnologia**.
+Profissional com mais de 15 anos de experiência atuando na ligação entre **operações, processos e tecnologia**.
 
 Trabalho com **análise e melhoria de processos, SAP/ERP e análise de dados** (SQL, Excel, Power BI): analiso fluxos de trabalho, identifico inconsistências, estruturo informação e transformo dados operacionais em decisão.
 
